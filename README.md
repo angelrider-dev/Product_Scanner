@@ -11,6 +11,8 @@ shows **why** it made its decision (Grad-CAM), and builds the customer's **bill 
 no typing. It is a working module of **MaalHub**, my AI-powered grocery distribution and management idea for Pakistan.
 
 ![MaalHub Scan demo](assets/demo.png)(assets/demo1.png) 
+![Grad-CAM result](assets/demo1.png)
+![Smart billing](assets/demo2.png)
 
 ---
 
