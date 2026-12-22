@@ -10,9 +10,11 @@
 shows **why** it made its decision (Grad-CAM), and builds the customer's **bill automatically**: no barcode scanner,
 no typing. It is a working module of **MaalHub**, my AI-powered grocery distribution and management idea for Pakistan.
 
-![MaalHub Scan demo](assets/demo.png)(assets/demo1.png) 
-![Grad-CAM result](assets/demo1.png)
-![Smart billing](assets/demo2.png)
+![MaalHub Scan demo](assets/demo.png)
+
+![CNN result with confidence and price](assets/demo1.png)
+
+![Smart billing cart](assets/demo2.png)
 
 ---
 
