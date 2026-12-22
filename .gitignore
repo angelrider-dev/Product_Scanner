@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+data/
+data_pk/
+downloads/
+receipts/
+*.zip
+*.tar.gz
+model/
+model_*/

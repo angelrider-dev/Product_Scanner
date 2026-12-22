@@ -1,0 +1,15 @@
+MaalHub Scan – test results
+Test images: 235
+Test accuracy: 1.0000
+
+                     precision    recall  f1-score   support
+
+lipton_yellow_label     1.0000    1.0000    1.0000        47
+    nestle_milk_pak     1.0000    1.0000    1.0000        47
+     olpers_1_litre     1.0000    1.0000    1.0000        47
+       shezan_mango     1.0000    1.0000    1.0000        47
+               tang     1.0000    1.0000    1.0000        47
+
+           accuracy                         1.0000       235
+          macro avg     1.0000    1.0000    1.0000       235
+       weighted avg     1.0000    1.0000    1.0000       235
