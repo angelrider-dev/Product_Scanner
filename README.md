@@ -124,4 +124,4 @@ arXiv:2104.02832, 2021 – [github.com/stalhabukhari/ARC](https://github.com/sta
 **Zohaib Safdar** – BS Computer Science, University of Gujrat · Flutter & AI developer
 [LinkedIn](https://www.linkedin.com/in/zohaib-safdar-39316741b/) · [GitHub](https://github.com/angelrider-dev/Product_Scanner|angelrider-dev)
 
-Built as a project for *Introduction to Deep Learning*. Licensed under the [MIT License](LICENSE).
+Built as a project for *Maalhub*. Licensed under the [MIT License](LICENSE).
